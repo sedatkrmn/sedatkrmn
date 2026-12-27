@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://vercel.app" width="100%" />
-
+# Merhaba 👋, Ben Sedat (`@sedatkrmn`)
 ### Windows & Android Sistem Araçları Geliştiricisi | Rust & Açık Kaynak Meraklısı
 
 [![Profile Views](https://komarev.com)](https://github.com)
@@ -10,27 +9,30 @@
 
 ---
 
-<img align="right" alt="Coding" width="280" src="https://githubusercontent.com" />
-
 ### 🚀 Neler Üzerinde Çalışıyorum?
 - 🎧 Sıfır gecikmeli, kayıpsız kablosuz Android-Windows ses alıcısı **[WaveTray](https://github.com)** projesini geliştiriyorum.
 - ⚡ Düşük kaynak tüketimli sistem programlama (**Rust**, **Windows WASAPI**, **ADB**) ve oyun içi performans araçlarına odaklanıyorum.
-- 🛠️ Arka planda **~2 MB RAM** ve **%0 CPU** hedefiyle çalışan yerel masaüstü araçları tasarlıyorum.
-
-<br clear="right"/>
+- 🛠️ Arka planda minimum kaynak tüketen yerel masaüstü araçları tasarlıyorum.
 
 ---
 
 ### 🛠️ Kullandığım Diller ve Araçlar
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" alt="Diller ve Araçlar" />
-  </a>
+  <img src="https://githubusercontent.com" alt="Rust" width="42" height="42" />
+  <img src="https://githubusercontent.com" alt="Android" width="42" height="42" />
+  <img src="https://githubusercontent.com" alt="Windows" width="42" height="42" />
+  <img src="https://githubusercontent.com" alt="Python" width="42" height="42" />
+  <img src="https://githubusercontent.com" alt="C++" width="42" height="42" />
+  <img src="https://githubusercontent.com" alt="C#" width="42" height="42" />
+  <img src="https://githubusercontent.com" alt="PowerShell" width="42" height="42" />
+  <img src="https://githubusercontent.com" alt="Git" width="42" height="42" />
+  <img src="https://githubusercontent.com" alt="GitHub" width="42" height="42" />
+  <img src="https://githubusercontent.com" alt="VS Code" width="42" height="42" />
 </p>
 
 ---
 
-### 📊 Katkı İstatistikleri
+### 📊 GitHub İstatistikleri
 <div align="center">
   <img src="https://demolab.com" alt="GitHub Streak" />
 </div>
