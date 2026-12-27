@@ -39,11 +39,3 @@
 </p>
 
 
-
-
----
-
-### 📊 GitHub İstatistikleri
-<div align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</div>
