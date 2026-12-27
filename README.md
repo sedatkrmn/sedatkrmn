@@ -29,7 +29,7 @@
 - 🎧 Sıfır gecikmeli, kayıpsız kablosuz Android-Windows ses alıcısı **[WaveTray](https://github.com)** projesini geliştiriyorum.
 - ⚡ Düşük kaynak tüketimli sistem programlama (**Rust**, **Windows WASAPI**, **ADB**) ve oyun içi performans araçlarına odaklanıyorum.
 - 🛠️ Arka planda minimum kaynak tüketen yerel masaüstü araçları tasarlıyorum.
-- 
+  
 <br clear="right"/>
 ---
 
