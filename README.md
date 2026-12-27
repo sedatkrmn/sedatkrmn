@@ -14,13 +14,13 @@
   <table>
     <tr>
       <td align="center" valign="middle">
-        <img src="https://github.com" alt="WaveTray Logo" width="85" />
+        <img src="https://github.com/sedatkrmn/WaveTray/blob/main/logo.png?raw=true" alt="WaveTray Logo" width="85" />
       </td>
       <td align="center" valign="middle">
         <h3>⇄</h3>
       </td>
       <td align="center" valign="middle">
-        <img src="https://skillicons.dev" alt="Windows" width="65" />
+        <img src="https://skillicons.dev/icons?i=windows" alt="Windows" width="65" />
       </td>
     </tr>
   </table>
