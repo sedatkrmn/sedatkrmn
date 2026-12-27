@@ -17,7 +17,8 @@
 
 <h1 align="center">Hi 👋, I'm Sedat</h1>
 
-### Windows & Android Sistem Araçları Geliştiricisi | Rust & Açık Kaynak Meraklısı
+### Windows & Android System Utilities Developer | Rust & Open-Source Enthusiast
+
 
 ---
 
