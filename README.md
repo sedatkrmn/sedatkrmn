@@ -17,7 +17,8 @@
 
 <h1 align="center">Hi 👋, I'm Sedat</h1>
 
-### Windows & Android System Utilities Developer | Rust & Open-Source Enthusiast
+<h3 align="center">Windows & Android System Utilities Developer | Rust & Open-Source Enthusiast</h3>
+
 
 
 ---
