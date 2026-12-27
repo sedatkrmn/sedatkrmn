@@ -18,7 +18,7 @@
 # Merhaba 👋, Ben Sedat (`@sedatkrmn`)
 ### Windows & Android Sistem Araçları Geliştiricisi | Rust & Açık Kaynak Meraklısı
 
-[![Profile Views](https://komarev.com)](https://github.com)
+[![Profile Views](https://komarev.com)](https://github.com/sedatkrmn/sedatkrmn)
 
 </div>
 
