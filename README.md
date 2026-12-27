@@ -23,7 +23,9 @@
 
 ### 🛠️ Kullandığım Diller ve Araçlar
 <p align="left">
-  <img src="https://skillicons.dev" alt="Tech Stack" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev" alt="Diller ve Araçlar" />
+  </a>
 </p>
 
 ---
