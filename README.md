@@ -18,17 +18,17 @@
 
 ### 🛠️ Kullandığım Diller ve Araçlar
 <p align="left">
-  <img src="https://githubusercontent.com" alt="Rust" width="42" height="42" />
-  <img src="https://githubusercontent.com" alt="Android" width="42" height="42" />
-  <img src="https://githubusercontent.com" alt="Windows" width="42" height="42" />
-  <img src="https://githubusercontent.com" alt="Python" width="42" height="42" />
-  <img src="https://githubusercontent.com" alt="C++" width="42" height="42" />
-  <img src="https://githubusercontent.com" alt="C#" width="42" height="42" />
-  <img src="https://githubusercontent.com" alt="PowerShell" width="42" height="42" />
-  <img src="https://githubusercontent.com" alt="Git" width="42" height="42" />
-  <img src="https://githubusercontent.com" alt="GitHub" width="42" height="42" />
-  <img src="https://githubusercontent.com" alt="VS Code" width="42" height="42" />
+  <img src="Rust.svg" alt="Rust" width="42" height="42" />
+  <img src="AndroidStudio-Dark.svg" alt="Android" width="42" height="42" />
+  <img src="Windows-Dark.svg" alt="Windows" width="42" height="42" />
+  <img src="Python-Dark.svg" alt="Python" width="42" height="42" />
+  <img src="CPP.svg" alt="C++" width="42" height="42" />
+  <img src="CS.svg" alt="C#" width="42" height="42" />
+  <img src="Powershell-Dark.svg" alt="PowerShell" width="42" height="42" />
+  <img src="Git.svg" alt="Git" width="42" height="42" />
+  <img src="VSCode-Dark.svg" alt="VS Code" width="42" height="42" />
 </p>
+
 
 ---
 
