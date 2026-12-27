@@ -1,12 +1,13 @@
 <div align="center">
   
 <div align="center">
-  <img src="https://github.com/sedatkrmn/WaveTray/blob/main/logo.png?raw=true" alt="WaveTray Logo" width="110" valign="middle" />
+  <img src="https://github.com/sedatkrmn/WaveTray/blob/main/logo.png?raw=true" alt="WaveTray Logo" width="95" valign="middle" />
   &nbsp;&nbsp;&nbsp;
   <strong>⇄</strong>
   &nbsp;&nbsp;&nbsp;
- <img src="https://skillicons.dev/icons?i=windows" />
+  <img src="https://skillicons.dev/icons?i=windows" alt="Windows" width="70" valign="middle" />
 </div>
+
 
 
 
