@@ -10,6 +10,40 @@
 
 
 
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <img src="https://github.com" alt="WaveTray Logo" width="85" />
+      </td>
+      <td align="center" valign="middle">
+        <h3>⇄</h3>
+      </td>
+      <td align="center" valign="middle">
+        <img src="https://skillicons.dev" alt="Windows" width="65" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Merhaba 👋, Ben Sedat (`@sedatkrmn`)
 ### Windows & Android Sistem Araçları Geliştiricisi | Rust & Açık Kaynak Meraklısı
