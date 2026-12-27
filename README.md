@@ -15,7 +15,7 @@
 </div>
 
 
-# Merhaba 👋, Ben Sedat (`@sedatkrmn`)
+# Hi👋, I'm Sedat
 ### Windows & Android Sistem Araçları Geliştiricisi | Rust & Açık Kaynak Meraklısı
 
 ---
