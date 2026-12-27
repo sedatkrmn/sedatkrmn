@@ -31,6 +31,7 @@
 - 🛠️ Arka planda minimum kaynak tüketen yerel masaüstü araçları tasarlıyorum.
   
 <br clear="right"/>
+
 ---
 
 ### 🛠️ Kullandığım Diller ve Araçlar
