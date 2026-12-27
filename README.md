@@ -19,8 +19,7 @@
 ### 🛠️ Kullandığım Diller ve Araçlar
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,androidstudio,windows,py,cpp,cs,c,powershell,git,github,vscode
-" />
+    <img src="https://skillicons.dev/icons?i=rust,androidstudio,windows,py,cpp,cs,c,powershell,git,github,vscode" />
   </a>
 </p>
 
