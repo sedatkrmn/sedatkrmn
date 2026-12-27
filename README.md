@@ -1,7 +1,13 @@
 <div align="center">
   
 <div align="center">
-  <img src="https://github.com/sedatkrmn/WaveTray/blob/main/logo.png?raw=true" alt="WaveTray Logo" width="110" />
+  <img src="https://github.com/sedatkrmn/WaveTray/blob/main/logo.png?raw=true" alt="WaveTray Logo" width="110" valign="middle" />
+  &nbsp;&nbsp;&nbsp;
+  <strong>⇄</strong>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com" alt="Windows Logo" width="75" valign="middle" />
+</div>
+
 
 
 # Merhaba 👋, Ben Sedat (`@sedatkrmn`)
