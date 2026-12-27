@@ -1,6 +1,6 @@
 <div align="center">
   
-<img src="https://github.com" alt="WaveTray Logo" width="95" />
+<img src="logo.png" alt="WaveTray Logo" width="95" />
 
 # Merhaba 👋, Ben Sedat (`@sedatkrmn`)
 ### Windows & Android Sistem Araçları Geliştiricisi | Rust & Açık Kaynak Meraklısı
