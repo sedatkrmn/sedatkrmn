@@ -15,7 +15,8 @@
 </div>
 
 
-# Hi👋, I'm Sedat
+<h1 align="center">Hi 👋, I'm Sedat</h1>
+
 ### Windows & Android Sistem Araçları Geliştiricisi | Rust & Açık Kaynak Meraklısı
 
 ---
