@@ -1,4 +1,5 @@
 <div align="right">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/-%E2%94%80-1f2937?style=flat-square" alt="Minimize" />
   <img src="https://img.shields.io/badge/-%E2%96%A1-1f2937?style=flat-square" alt="Maximize" />
   <img src="https://img.shields.io/badge/-%C3%97-991b1b?style=flat-square" alt="Close" />
