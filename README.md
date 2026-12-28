@@ -1,3 +1,7 @@
+<div align="right">
+  <img src="https://github.com/sedatkrmn/sedatkrmn/blob/main/win-controls.svg?raw=true" height="28" alt="Window controls" />
+</div>
+
 <div align="center">
   <table>
     <tr>
@@ -20,7 +24,7 @@
 
 ---
 
-<p align="right">
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=sedatkrmn&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
