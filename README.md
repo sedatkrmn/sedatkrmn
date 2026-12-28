@@ -34,7 +34,26 @@
 ### 🛠️ Languages and Tools I Use
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,androidstudio,windows,py,cpp,cs,c,powershell,git,github,vscode" />
-  </a>
+  <a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust" height="48" alt="Rust" /></a>
+  <a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" height="48" alt="Android Studio" /></a>
+  <a href="https://learn.microsoft.com/windows/"><img src="https://skillicons.dev/icons?i=windows" height="48" alt="Windows" /></a>
+  <a href="https://docs.python.org/3/"><img src="https://skillicons.dev/icons?i=py" height="48" alt="Python" /></a>
+  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++" /></a>
+  <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://skillicons.dev/icons?i=cs" height="48" alt="C#" /></a>
+  <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" height="48" alt="C" /></a>
+  <a href="https://learn.microsoft.com/powershell/"><img src="https://skillicons.dev/icons?i=powershell" height="48" alt="PowerShell" /></a>
+  <a href="https://git-scm.com/doc"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" /></a>
+  <a href="https://docs.github.com/"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub" /></a>
+  <a href="https://code.visualstudio.com/docs"><img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code" /></a>
+</p>
+
+---
+
+### 🔗 Quick Links
+
+<p align="center">
+  <a href="https://github.com/sedatkrmn/WaveTray"><img src="https://img.shields.io/badge/Project-WaveTray-0078D6?style=for-the-badge&logo=rust&logoColor=white" alt="WaveTray" /></a>
+  <a href="https://github.com/sedatkrmn/WaveTray/releases"><img src="https://img.shields.io/badge/Download-Releases-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="Releases" /></a>
+  <a href="https://github.com/sedatkrmn/WaveTray/issues"><img src="https://img.shields.io/badge/Support-Issues-F97316?style=for-the-badge&logo=github&logoColor=white" alt="Issues" /></a>
+  <a href="https://github.com/sedatkrmn"><img src="https://img.shields.io/badge/GitHub-sedatkrmn-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
