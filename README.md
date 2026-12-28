@@ -1,5 +1,7 @@
 <div align="right">
-  <img src="https://github.com/sedatkrmn/sedatkrmn/blob/main/win-controls.svg?raw=true" height="28" alt="Window controls" />
+  <img src="https://img.shields.io/badge/-%E2%94%80-1f2937?style=flat-square" alt="Minimize" />
+  <img src="https://img.shields.io/badge/-%E2%96%A1-1f2937?style=flat-square" alt="Maximize" />
+  <img src="https://img.shields.io/badge/-%C3%97-991b1b?style=flat-square" alt="Close" />
 </div>
 
 <div align="center">
