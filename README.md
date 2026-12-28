@@ -20,6 +20,10 @@
 
 ---
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sedatkrmn&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+</p>
+
 <img align="right" alt="Coding" width="260" src="https://camo.githubusercontent.com/403d969cfb646be323a8e1e0ca00a5f4e0fb0b582495f1a02e7c8d1362f95f1d/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f313136323037372f73637265656e73686f74732f333834383931342f70726f6772616d6d65722e676966" />
 
 ### 🚀 What I'm Working On
