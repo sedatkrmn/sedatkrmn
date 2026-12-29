@@ -62,7 +62,7 @@
 ### 🔗 Quick Links
 
 <p align="center">
-  <a href="https://github.com/sedatkrmn/DroidTray"><img src="https://img.shields.io/badge/Project-WaveTray-0078D6?style=for-the-badge&logo=rust&logoColor=white" alt="DroidTray" /></a>
+  <a href="https://github.com/sedatkrmn/DroidTray"><img src="https://img.shields.io/badge/Project-DroidTray-0078D6?style=for-the-badge&logo=rust&logoColor=white" alt="DroidTray" /></a>
   <a href="https://github.com/sedatkrmn/DroidTray/releases"><img src="https://img.shields.io/badge/Download-Releases-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="Releases" /></a>
   <a href="https://github.com/sedatkrmn/WaveTray/issues"><img src="https://img.shields.io/badge/Support-Issues-F97316?style=for-the-badge&logo=github&logoColor=white" alt="Issues" /></a>
   <a href="https://github.com/sedatkrmn"><img src="https://img.shields.io/badge/GitHub-sedatkrmn-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
