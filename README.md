@@ -8,7 +8,7 @@
   <table>
     <tr>
       <td align="center" valign="middle">
-        <img src="https://github.com/sedatkrmn/DroidTray/blob/main/logo.png?raw=true" alt="WaveTray Logo" width="85" />
+        <img src="https://github.com/sedatkrmn/DroidTray/blob/main/logo.png?raw=true" alt="DroidTray Logo" width="85" />
       </td>
       <td align="center" valign="middle">
         <h3>⇄</h3>
