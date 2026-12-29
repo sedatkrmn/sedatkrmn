@@ -8,7 +8,7 @@
   <table>
     <tr>
       <td align="center" valign="middle">
-        <img src="https://github.com/sedatkrmn/WaveTray/blob/main/logo.png?raw=true" alt="WaveTray Logo" width="85" />
+        <img src="https://github.com/sedatkrmn/DroidTray/blob/main/logo.png?raw=true" alt="WaveTray Logo" width="85" />
       </td>
       <td align="center" valign="middle">
         <h3>⇄</h3>
@@ -62,8 +62,8 @@
 ### 🔗 Quick Links
 
 <p align="center">
-  <a href="https://github.com/sedatkrmn/WaveTray"><img src="https://img.shields.io/badge/Project-WaveTray-0078D6?style=for-the-badge&logo=rust&logoColor=white" alt="DroidTray" /></a>
-  <a href="https://github.com/sedatkrmn/WaveTray/releases"><img src="https://img.shields.io/badge/Download-Releases-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="Releases" /></a>
+  <a href="https://github.com/sedatkrmn/DroidTray"><img src="https://img.shields.io/badge/Project-WaveTray-0078D6?style=for-the-badge&logo=rust&logoColor=white" alt="DroidTray" /></a>
+  <a href="https://github.com/sedatkrmn/DroidTray/releases"><img src="https://img.shields.io/badge/Download-Releases-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="Releases" /></a>
   <a href="https://github.com/sedatkrmn/WaveTray/issues"><img src="https://img.shields.io/badge/Support-Issues-F97316?style=for-the-badge&logo=github&logoColor=white" alt="Issues" /></a>
   <a href="https://github.com/sedatkrmn"><img src="https://img.shields.io/badge/GitHub-sedatkrmn-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
